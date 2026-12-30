@@ -2,7 +2,7 @@
 <h1 align="center">Movnyk</h1>
 <p align="center"><strong>Переклад чату WoW Forever українською та іншими мовами</strong><br>Chat translation and multilingual replies for WoW Forever</p>
 
-<p align="center"><a href="https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-Setup.exe"><strong>Інсталятор Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-portable.zip"><strong>Портативний ZIP</strong></a> &nbsp; · &nbsp; <a href="GUIDE.uk.md">Інструкція</a> &nbsp; · &nbsp; <a href="#english">English</a></p>
+<p align="center"><a href="https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-Setup.exe"><strong>Інсталятор Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-portable.zip"><strong>Портативний ZIP</strong></a> &nbsp; · &nbsp; <a href="GUIDE.uk.md">Інструкція</a> &nbsp; · &nbsp; <a href="#english">English</a></p>
 
 ![Переклад повідомлень групи, гільдії та приватного чату над оригіналами](docs/images/chat.jpg)
 
@@ -14,13 +14,15 @@
 
 **Уже користуєтеся тестовою версією?** Якщо в налаштуваннях ще немає пункту **Також перевіряти тестові версії**, завантажте новий інсталятор вручну й запустіть його поверх попередньої версії. Для портативної копії [оновіть ZIP](GUIDE.uk.md#портативна-версія) та збережіть папку **Data**. Щоб дізнаватися про наступні тестові випуски, увімкніть цей пункт у розділі **Гра й оновлення** й збережіть зміни.
 
-**[Movnyk-Setup.exe](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-Setup.exe)** містить програму й аддон для спільного тестування. Для оновлення наявної програми завантажте тільки інсталятор. Інсталятор оновить програму й аддон разом, навіть якщо раніше ви встановили аддон через CurseForge. Перевірте папку `_forever_` під час встановлення. [Раніше опубліковані версії](https://github.com/AndriiVeremi/Movnyk/releases) можуть мати інший порядок запуску.
+**[Movnyk-Setup.exe](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-Setup.exe)** містить програму й аддон для спільного тестування. Для оновлення наявної програми завантажте тільки інсталятор. Якщо аддон уже є з CurseForge, залиште його на місці. Переконайтеся, що інсталятор показує шлях до вашої папки `_forever_`. Він збереже копію попереднього аддона й оновить його разом із програмою. [Раніше опубліковані версії](https://github.com/AndriiVeremi/Movnyk/releases) можуть мати інший порядок запуску.
 
-1. Закрийте WoW. Видаляти стару програму не потрібно. Якщо Movnyk завис, інсталятор запропонує завершити його. Спочатку збережіть чернетку. Перевірте [контрольну суму](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/SHA256SUMS.txt) завантаженого файлу. Інсталятор без цифрового підпису. Не вимикайте захист Windows.
+1. Закрийте WoW. Видаляти стару програму не потрібно. Якщо Movnyk завис, інсталятор запропонує завершити його. Спочатку збережіть чернетку. Перевірте [контрольну суму](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/SHA256SUMS.txt) завантаженого файлу. Інсталятор без цифрового підпису. Не вимикайте захист Windows.
 2. В інсталяторі виберіть **Українська** (типово) або **English**. Під час оновлення можна зберегти поточні мови. Перевірте шлях `_forever_\Interface\AddOns\Movnyk`. Запустіть програму й гру у віконному режимі або у вікні на весь екран.
 3. Movnyk запуститься в треї біля годинника. Під час першого входу в гру прочитайте запит і дозвольте передачу чату, якщо згодні. Перший запуск мовних моделей потребує інтернету.
 
-**[Портативна версія](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-portable.zip)** працює без встановлення програми. Закрийте іншу копію Movnyk, розпакуйте весь ZIP у власну папку та запустіть **Movnyk.exe**. Якщо аддон відсутній або застарілий, скористайтеся пунктом **Налаштування → Гра й оновлення → Встановити аддон**. Профіль і моделі зберігаються окремо в **Data**. [Як додати аддон та оновлювати ZIP](GUIDE.uk.md#портативна-версія).
+**[Портативна версія](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-portable.zip)** працює без встановлення програми. Закрийте іншу копію Movnyk, розпакуйте весь ZIP у власну папку та запустіть **Movnyk.exe**. Якщо аддон відсутній або застарілий, скористайтеся пунктом **Налаштування → Гра й оновлення → Встановити аддон**. Профіль і моделі зберігаються окремо в **Data**. [Як додати аддон та оновлювати ZIP](GUIDE.uk.md#портативна-версія).
+
+**Немає вкладки «Чат» біля мінікарти?** Перевірте версію аддона в **Налаштування → Гра й оновлення → Підключення** під час гри. Якщо аддон старіший, натисніть **Оновити аддон**, підтвердьте заміну й перезапустіть WoW. [Як залишити тільки переклад](GUIDE.uk.md#як-залишити-тільки-переклад).
 
 **Три режими офлайн-перекладу** доступні в програмі Windows у **Налаштування → Переклад**.
 
@@ -42,17 +44,17 @@
 
 - **Мова гравця.** У вікні відповіді клацніть репліку правою кнопкою → **Мова гравця**. Movnyk повторно перекладе цей рядок і збереже вибір для наступних повідомлень і відповідей. Виберіть **Автоматично**, щоб скасувати прив’язку. Для разової повторної спроби є **Перекласти ще раз**.
 - **Пріоритет.** У черзі аддона першими йдуть приватні повідомлення та попередження рейду, далі група, рейд і підземелля. Черга також залишає час для звичайних каналів.
-- **Оригінал.** Затримайте вказівник над перекладом. Якщо оригінал уже показано під рядком або обидва тексти однакові, додаткова підказка не з’явиться.
+- **Оригінал.** Виберіть **Чат → Оригінальний текст у Movnyk → При наведенні** й затримайте вказівник над перекладом. Якщо оригінал уже показано під рядком або обидва тексти однакові, додаткова підказка не з’явиться.
 - **Історія.** Тримайте **Alt** і прокручуйте коліщатко над прозорим чатом. Згасання призупиниться. Кнопка **↓ До останніх** покаже кількість нових рядків і поверне вниз. Відпустіть Alt, щоб повернутися до звичайного режиму. Доступні переклади з останніх 100 записів поточного сеансу. Запис історії на диск для цього не потрібен.
 - **Повтори.** Однакові репліки від одного гравця в тому самому каналі за 15 секунд об’єднуються з позначкою **×2**, **×3** тощо. Це діє в гільдії, загальних каналах з відомим номером та чаті поруч. Приватні, групові, рейдові й відновлені після бою повідомлення залишаються окремими.
 
-Підказки при наведенні та об’єднання повторів можна вимкнути окремо в **Налаштування → Вигляд чату**. Збережену мову можна видалити в **Історія та сповіщення** кнопкою **×** біля імені.
+Для режиму **Як у програмі** підказки при наведенні та об’єднання повторів можна вимкнути окремо в **Налаштування → Вигляд чату**. Збережену мову можна видалити в **Історія та сповіщення** кнопкою **×** біля імені.
 
 ## Довідка й фон чату
 
 Натисніть лівою кнопкою значок Movnyk біля мінікарти → **Довідка** або введіть `/movnyk help`. Вкладка **Відповіді** підкаже, як написати гравцеві. Поруч є **Команди**, **Вигляд і канали** та **Історія й мова**.
 
-Для кращого контрасту натисніть **Фон із програми** внизу налаштувань аддона. Кожне натискання змінює прозорість усієї панелі чату із заокругленими кутами. Яскравість тексту залишається сталою. Коли останнє повідомлення зникає, фон теж зникає.
+Для кращого контрасту натисніть **Фон із програми** внизу вкладки **Чат**. Кожне натискання змінює прозорість усієї панелі чату із заокругленими кутами. Яскравість тексту залишається сталою. Коли останнє повідомлення зникає, фон теж зникає.
 
 | Команда | Що побачите |
 | --- | --- |
@@ -63,11 +65,13 @@
 
 У Windows відкрийте **Налаштування → Вигляд чату → Прозорість фону чату**. Перевірте приклад над повзунком і натисніть **Зберегти**. Значення з гри має пріоритет, доки не повернетеся до `/movnyk bg auto`.
 
-## Пересувайте переклад мишкою
+## Вигляд і розташування чату
 
-У меню біля мінікарти **Сховати оригінали WoW** приховує нові репліки, прийняті до перекладу в основному чаті. Спершу перевірте, чи видно переклад, бо аддон не знає, чи програма Windows отримала кожен рядок. **Сховати переклад** (або **Shift + лівий клік** по значку) прибирає прозорий чат і знову показує нові оригінали. Передача триває. Правий клік по значку зупиняє її.
+**Щоб бачити лише переклад**, натисніть значок Movnyk біля мінікарти → **Чат** → **Тест перекладу**. Коли побачите переклад, натисніть **Лише переклад**. Вікно WoW зникне, а в Movnyk залишаться переклади без оригіналів і підказок. **Enter** тимчасово повертає чат WoW для введення. **Повернути чат WoW** скасовує цей вибір.
 
-Натисніть значок Movnyk біля мінікарти → **Пересунути чат**. Перетягніть рамку в потрібне місце й потягніть за правий нижній кут, щоб змінити розмір. **Готово** зберігає положення у режимі **Вільно**, **Esc** скасовує зміни. Вікно відповіді залишається закритим.
+У розділі **Чат WoW** можна окремо вибрати **Без дублів** або **Сховати вікно**. У розділі **Оригінальний текст у Movnyk** можна показувати оригінал під перекладом, при наведенні, сховати його або залишити вибір програмі Windows. Для цього оновіть і програму, і аддон. **Shift + лівий клік** по значку ховає переклад і повертає чат WoW. Правий клік зупиняє передачу.
+
+Натисніть значок Movnyk біля мінікарти → **Чат → Пересунути чат**. Перетягніть рамку в потрібне місце й потягніть за правий нижній кут, щоб змінити розмір. **Готово** зберігає положення у режимі **Вільно**, **Esc** скасовує зміни. Вікно відповіді залишається закритим.
 
 ## Короткі повідомлення
 
@@ -118,17 +122,17 @@ To try a test build, choose the installer or the portable ZIP. Close other copie
 
 The overlay shows player names in semibold cyan and keeps gold for alerts. Movnyk expands common WoW slang in nine languages before translating. The offline Russian–Ukrainian glossary handles familiar terms directly. Bergamot translates the remaining Russian–Ukrainian text via English. Short follow-ups can use up to four lines from the same channel or private conversation within 90 seconds.
 
-In the minimap menu, **Hide WoW originals** filters new incoming lines queued for translation from the main chat for this session. Check translations first. The addon cannot confirm delivery to the Windows app. **Hide translations** or **Shift + left click** toggles the overlay and restores new originals when hidden. Right-click the icon to stop sharing.
+Open **Movnyk → Chat** at the minimap and check **Test translation** first. **Translation only** hides the standard WoW chat window and original text in the overlay. Press **Enter** to type in WoW. **Restore WoW chat** reverses the shortcut. You can also set **WoW chat** and **Original text in Movnyk** independently. Update both the addon and Windows app for these controls. Shift + left click the icon to hide the overlay and restore WoW chat. Right-click to stop sharing.
 
 Hold **Alt** and scroll over the overlay to review translations. **↓ Latest** shows the new message count. Release Alt to return to live chat. Hover over a translation to see the original. Right-click a message in the reply window → **Player language** to save a choice or return to **Automatic**. Choose **Translate again** to retry. Whispers and raid warnings have priority. Identical public, local and guild lines from the same player in the same channel within 15 seconds get a repeat count. You can disable hover tips and grouping under **Chat appearance**.
 
 Click the Movnyk minimap icon → **Help** or enter `/movnyk help` for replies, commands and layout. The bottom middle button in addon settings cycles through background options. Use `/movnyk bg 75` for light shading across the entire rounded chat panel, 0 for solid black or 100 for clear. Use `/movnyk bg auto` to follow **Settings → Chat appearance → Chat background transparency** in Windows (default 100%). Adjust the slider, check the preview and save.
 
-**[Portable ZIP](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-portable.zip)** is an alternative to setup. Close any running copy, extract the entire archive to a writable folder and run **Movnyk.exe**. Settings and models live in **Data**. If the addon is missing or outdated, use **Settings → Program → Install addon**. Both downloads include the current addon. Both builds are unsigned.
+**[Portable ZIP](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-portable.zip)** is an alternative to setup. Close any running copy, extract the entire archive to a writable folder and run **Movnyk.exe**. Settings and models live in **Data**. If the addon is missing or outdated, use **Settings → Program → Install addon**. Both downloads include the current addon. Both builds are unsigned.
 
-1. Close WoW and save any reply draft. Setup can stop a stuck Movnyk instance after confirmation. Run [Movnyk-Setup.exe](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-Setup.exe). The unsigned installer contains both the Windows companion and the addon. Update the companion even if CurseForge has already updated your addon. Choose **English** or **Українська** (default). Updates can keep your current languages. Confirm the Forever folder. If setup missed the game, start Forever, click the Movnyk tray icon and use **Install addon** in the Movnyk chat window, then restart the game.
+1. Close WoW and save any reply draft. Setup can stop a stuck Movnyk instance after confirmation. Run [Movnyk-Setup.exe](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.26/Movnyk-Setup.exe). The unsigned installer contains both the Windows companion and the addon. Update the companion even if CurseForge has already updated your addon. Choose **English** or **Українська** (default). Updates can keep your current languages. Confirm the Forever folder. If setup missed the game, start Forever, click the Movnyk tray icon and use **Install addon** in the Movnyk chat window, then restart the game.
 2. Movnyk starts in the system tray. Start WoW Forever in windowed or borderless mode. Review the sharing prompt. After consent, translations appear automatically over the game. Use **Settings → Translation → Languages for offline play → Prepare offline** to download Ukrainian, English and Russian models in advance (up to 130 MB). The default 20-second timer pauses while you are away from WoW. You can keep translations on screen in chat appearance settings.
-3. Click the Movnyk minimap icon and select **Move chat**. Drag the frame to move it or the bottom right corner to resize it. Click **Done** to save the **Custom** layout or press **Esc** to cancel.
+3. Click the Movnyk minimap icon and select **Chat → Move chat**. If the Chat tab is missing, check **Settings → Program → Connection** while playing, choose **Update add-on** if offered and restart WoW. Drag the frame to move it or the bottom right corner to resize it. Click **Done** to save the **Custom** layout or press **Esc** to cancel.
 4. Click the tray icon or select **Open reply** in the minimap menu. Click a player name in the overlay to open a whisper in the player’s language. For a two-word name the copied command looks like `/cw Neri Frost Thanks!`. Shift + click anywhere on a translation also works. Click a public message in the reply window to add its channel and player name (e.g. `/p Alex, Thanks!`), or select **Text only**. Then type your reply and press **Enter** to translate and copy. Focus returns to the game after copying if available. Check the recipient, paste into an empty chat field and send manually. Right-click a message for conversation, copy and mute actions. Copied replies stay in the conversation. The addon can recover some restricted lines once WoW makes them readable again.
 5. Use `/movnyk off` to stop new transfers, `/movnyk on` to resume and `/movnyk revoke` to withdraw consent.
 
