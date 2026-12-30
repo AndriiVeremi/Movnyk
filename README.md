@@ -12,6 +12,8 @@
 
 Для тестування виберіть один із двох файлів нижче. Перед запуском закрийте іншу копію Movnyk. Архіви **Source code** на GitHub містять лише документацію, ілюстрації та ліцензії.
 
+**Уже користуєтеся тестовою версією?** Якщо в налаштуваннях ще немає пункту **Також перевіряти тестові версії**, завантажте новий інсталятор вручну й запустіть його поверх попередньої версії. Для портативної копії [оновіть ZIP](GUIDE.uk.md#портативна-версія) та збережіть папку **Data**. Щоб дізнаватися про наступні тестові випуски, увімкніть цей пункт у розділі **Гра й оновлення** й збережіть зміни.
+
 **[Movnyk-Setup.exe](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/Movnyk-Setup.exe)** містить програму й аддон для спільного тестування. Для оновлення наявної програми завантажте тільки інсталятор. Інсталятор оновить програму й аддон разом, навіть якщо раніше ви встановили аддон через CurseForge. Перевірте папку `_forever_` під час встановлення. [Раніше опубліковані версії](https://github.com/AndriiVeremi/Movnyk/releases) можуть мати інший порядок запуску.
 
 1. Закрийте WoW. Видаляти стару програму не потрібно. Якщо Movnyk завис, інсталятор запропонує завершити його. Спочатку збережіть чернетку. Перевірте [контрольну суму](https://github.com/AndriiVeremi/Movnyk/releases/download/v2.0.0-beta.24/SHA256SUMS.txt) завантаженого файлу. Інсталятор без цифрового підпису. Не вимикайте захист Windows.
@@ -107,6 +109,8 @@ Movnyk захищає від перекладу імена персонажа т
 For regular play, get the [Windows app from Microsoft Store](https://apps.microsoft.com/detail/9NGX5C7RCMP1) and the [WoW addon from CurseForge](https://www.curseforge.com/wow/addons/movnyk). Each updates separately. Restart WoW after updating the addon. Store versions may differ from GitHub test builds.
 
 To try a test build, choose the installer or the portable ZIP. Close other copies of Movnyk first. GitHub’s **Source code** archives contain only documentation, images and licenses.
+
+**Already testing?** If your settings have no option to check for test releases, download and run the installer over your current version. For the portable build, update the ZIP and keep your **Data** folder. Turn on **Include test releases** under **Program** and save your settings to get future test notifications.
 
 **Movnyk translates free-form WoW Forever chat** in a Windows overlay. Pick a message to reply in the sender’s detected language. Check the translation before pasting it yourself. Detection can be wrong, especially for slang or short messages.
 
