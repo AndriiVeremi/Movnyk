@@ -8,6 +8,6 @@ Movnyk includes the following components in its Windows package.
 * [cld3-asm 4.0.0](https://www.npmjs.com/package/cld3-asm/v/4.0.0), MIT, with its license in resources/app/node_modules/cld3-asm/LICENSE. Includes [CLD3](https://github.com/google/cld3), Apache 2.0, see licenses/Apache-2.0.txt.
 * Go runtime and standard library, see licenses/Go.txt. The installer uses [xz 0.5.18](https://github.com/ulikunitz/xz/tree/v0.5.18), see licenses/XZ.txt.
 
-Translation data is obtained on demand from [Mozilla Remote Settings](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records). The installer does not bundle these models. See the [Mozilla translation models project](https://github.com/mozilla/firefox-translations-models) for upstream information. DeepSeek is an optional external service.
+Translation data is obtained on demand from [Mozilla Remote Settings](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records). The installer does not bundle these models. See the [Mozilla translation models project](https://github.com/mozilla/firefox-translations-models) for upstream information. OpenAI is an optional external service.
 
 World of Warcraft is a trademark of Blizzard Entertainment. Movnyk is an independent project.
