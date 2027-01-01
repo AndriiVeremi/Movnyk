@@ -26,6 +26,17 @@
 
 Щоб **оновлювати аддон після виходу з гри**, відкрийте **Налаштування → Гра й оновлення → Оновлення**, увімкніть **Оновлювати аддон після закриття WoW** і збережіть зміни. Залиште Movnyk у треї. Після завершення WoW програма збереже резервну копію старішого аддона й встановить версію зі свого комплекту. Початково ввімкнено ручне оновлення.
 
+### Чат видно, але він порожній
+
+У WoW введіть `/movnyk test de` (для перекладу на німецьку — `/movnyk test en`) й залишайте гру активною 5–10 секунд. Інші гравці тестової фрази не бачать.
+
+- **Тест з’явився.** Перевірте **Movnyk → Канали** біля мінікарти. Попросіть іншого гравця написати у вибраному каналі. Власні репліки аддон пропускає.
+- **Тесту немає.** Натисніть правою кнопкою значок Movnyk біля годинника → **Перевірити підключення**. Якщо бачите **Немає сигналу**, у грі відкрийте **Додатково**, перенесіть смужку у вільний кут, виберіть клітинку **3 px** й повторіть тест.
+
+[Що означають стани підключення](GUIDE.uk.md#якщо-чат-видно-але-він-порожній)
+
+### Офлайн-переклад
+
 **Три режими офлайн-перекладу** доступні в програмі Windows у **Налаштування → Переклад**.
 
 | Режим | Як працює |
@@ -85,6 +96,8 @@ Movnyk розпізнає короткі репліки за словами й �
 
 У прозорому чаті натисніть **стрілку біля перекладу** або **назву каналу**, щоб відповісти туди само. Лівий клік по **ніку** одразу відкриває приватну відповідь. Правий клік відкриває меню гравця. Обидві кнопки працюють і без дозволу **Заповнювати поле WoW**. Для нового повідомлення натисніть **олівець**, виберіть **Відповісти** біля мінікарти або введіть `/movnyk chat`. У полі під повідомленнями перевірте адресата, канал і мову. Пишіть своєю мовою без команди каналу.
 
+**Як написати гравцям поруч.** Натисніть олівець **«Нове повідомлення»** внизу праворуч або **Movnyk біля мінікарти → Відповісти**. У першому списку змініть `/p · Група` на **`/s · Поруч`**, у другому виберіть мову перекладу. Напишіть текст без `/s`. Якщо на кнопці **Відправити в WoW**, натисніть Enter у Movnyk, перевірте переклад і натисніть Enter у грі. Прихований чат WoW тимчасово з’явиться для підтвердження. Якщо на кнопці **Копіювати**, скопіюйте переклад і в грі натисніть **Enter → Ctrl+V → Enter**. [Приклад для прихованого чату](GUIDE.uk.md#як-написати-гравцям-поруч)
+
 - **Вставляти вручну** — Виберіть цей варіант під час першого входу. У Movnyk натисніть **Копіювати** або **Enter**. У WoW відкрийте порожній рядок клавішею **Enter**, вставте переклад через **Ctrl+V** і перевірте адресата. Для Battle.net виберіть одержувача в самій грі.
 - **Заповнювати поле WoW** — Це окремий експериментальний дозвіл під час першого входу або в меню біля мінікарти → **Відповіді**. Поза боєм натисніть **Відправити в WoW** або **Enter** у Movnyk. Перевірте текст у полі гри й натисніть **Enter у WoW** для надсилання. Якщо поле залишилось порожнім, поверніться до чернетки й натисніть значок копіювання.
 - **Один Enter** — Увімкніть **Заповнювати поле WoW** і **Надсилати одним Enter у Movnyk · на сеанс**. Дозвіл діє до вимкнення аддона або перезавантаження інтерфейсу. Якщо кнопка має напис **Надіслати**, Enter у Movnyk запускає одну спробу надсилання без другого Enter у грі. Поза боєм це доступно для привату WoW, групи, рейду, підземелля та гільдії за умови, що клієнт дозволяє дію. Для загального й торгового каналів використовуйте чернетку, а для Battle.net — копіювання.
@@ -134,6 +147,8 @@ To try a test build, choose the installer or the portable ZIP. Close other copie
 
 **Movnyk translates incoming WoW Forever chat in a transparent overlay.** Click the arrow beside a translation or its channel label to reply there. Left-click a player’s name to whisper or right-click it for reply options. Both actions work with **Fill in WoW chat** turned off. To start a new message, use the pencil button, **Reply** in the minimap menu or `/movnyk chat`. Confirm the channel, recipient and language, then type in your own language.
 
+**To speak to nearby players**, click the **New message** pencil at the bottom right or choose **Reply** from the minimap menu. Change `/p · Party` to **`/s · Local`**, select the target language and type without `/s`. With **Send to WoW**, press Enter in Movnyk, review the draft, then press Enter in WoW. Hidden WoW chat reappears temporarily. With **Copy**, copy the translation and press **Enter → Ctrl+V → Enter** in WoW. Local chat always requires confirmation in the game.
+
 - **Paste manually** on first use lets Movnyk translate the chat and copy your replies. Click **Copy** or press **Enter** in Movnyk. In WoW, press **Enter** to open an empty chat field, paste with **Ctrl+V** and check the recipient. Choose Battle.net recipients in the game.
 - **Fill in WoW chat** is experimental and requires explicit consent on first use or under **Replies** in the minimap menu. Outside combat, click **Send to WoW** or press **Enter** in Movnyk. Review the text and press **Enter in WoW** to send it. If the field stays empty, reopen your draft and click the copy icon.
 - **One Enter** — Enable **Fill in WoW chat** and **Send with one Enter in Movnyk · this session**. The second permission expires when you disable the addon or reload the UI. With **Send** visible, Enter in Movnyk requests one send without another Enter in the game. This applies to regular WoW whispers, party, raid, instance and guild outside combat when the client allows it. Use a draft for General and Trade, and copy for Battle.net.
@@ -141,6 +156,15 @@ To try a test build, choose the installer or the portable ZIP. Close other copie
 After a pause in typing, the overlay previews the translation locally. Check it, the channel and the recipient before pressing Enter. After a matching game confirmation, **You** shows the text you typed in your own language. Manual pastes and edits in WoW may have no matching confirmation.
 
 The experimental handoff temporarily writes translated replies and routing data into local addon font files. Data may remain after a crash. Blizzard approval is unconfirmed. Turn it off under **Replies → Fill in WoW chat** to continue with manual paste. The reply wheel inserts preset phrases for review without translation. Optional saved corrections are specific to the exact phrase and language pair.
+
+### Empty chat window
+
+In WoW, enter `/movnyk test de` and keep the game in focus for 5–10 seconds. Use `/movnyk test en` if your target language is German. Only you see the test.
+
+- **The test appears.** Open **Movnyk → Channels** by the minimap. Ask another player to send a new line in a selected channel. The addon skips your own messages.
+- **The test is missing.** Right-click the Movnyk tray icon → **Check connection**. If you see **No signal**, go to **Advanced** in the addon, move the strip to a clear corner, set the cell size to **3 px** and repeat the test. **Previously received** after switching to Windows means Movnyk has seen the signal before.
+
+### Translation and chat settings
 
 **Settings → Translation** offers three offline modes. **Fast** is the default. **Quality** translates directly between supported languages. **Smart** uses fast translation for English and direct translation for other supported pairs. For Quality or Smart, select **Download pack** (about 1.35 GB), wait for **Files verified**, then choose **Test translation** and **Save**.
 
